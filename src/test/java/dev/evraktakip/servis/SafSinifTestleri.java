@@ -38,6 +38,7 @@ class SafSinifTestleri {
     @CsvSource(delimiter = '|', value = {
             "Genelge|%genelge%",
             "  Boşluklu  |%boşluklu%",
+            "İZİN|%izin%",
             "%|%\\%%",
             "_|%\\_%",
             "a_b%c|%a\\_b\\%c%"})
