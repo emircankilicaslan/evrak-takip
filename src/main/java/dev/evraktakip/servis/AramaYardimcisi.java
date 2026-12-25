@@ -20,7 +20,8 @@ final class AramaYardimcisi {
         if (metin.length() > enCok) {
             metin = metin.substring(0, enCok);
         }
-        return "%" + metin.toLowerCase(Locale.ROOT)
+        // Oracle LOWER("İ") düz "i" döner; Java ise iki karaktere çevirdiği için eşleşme kaçıyordu
+        return "%" + metin.replace('İ', 'i').toLowerCase(Locale.ROOT)
                 .replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_") + "%";
     }
 }
